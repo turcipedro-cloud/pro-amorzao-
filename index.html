@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Para você ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial;
+      background: linear-gradient(135deg, #ff4e50, #fc913a);
+      color: white;
+      text-align: center;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    button {
+      padding: 10px 20px;
+      margin: 10px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    #nao {
+      position: absolute;
+    }
+
+    #mensagem {
+      display: none;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<div>
+  <h1>Oi meu amor ❤️</h1>
+  <p>Tenho uma pergunta...</p>
+  <h2>Você me ama? 😳</h2>
+
+  <button id="sim">Sim 💖</button>
+  <button id="nao">Não 😢</button>
+
+  <div id="mensagem">
+    Eu sabia 😍<br>
+    Eu te amo muito ❤️
+  </div>
+</div>
+
+<script>
+  const nao = document.getElementById("nao");
+  const sim = document.getElementById("sim");
+  const msg = document.getElementById("mensagem");
+
+  nao.addEventListener("touchstart", () => {
+    nao.style.left = Math.random() * 80 + "%";
+    nao.style.top = Math.random() * 80 + "%";
+  });
+
+  sim.onclick = () => {
+    msg.style.display = "block";
+  };
+</script>
+
+</body>
+</html>
